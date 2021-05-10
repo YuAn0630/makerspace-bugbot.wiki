@@ -7,8 +7,17 @@ Welcome to the makerspace-bugbot wiki!
 
 
 # Tips
-* Be careful when stripping the coating of the wire of vibrating motor as it is very thin.
+* Be careful when stripping the coating of the wires of vibrating motor as it is very thin.
 
 *
 
 # Applications
+
+* Smartphones
+![smart phones](https://github.com/YuAn0630/makerspace-bugbot/blob/main/1_gogpwn50r5cunc_dlxnu9a%20(1).jpg)
+
+* Game controller
+ 
+
+
+* 
