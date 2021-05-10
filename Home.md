@@ -17,7 +17,7 @@ Welcome to the makerspace-bugbot wiki!
 ![smart phones](https://github.com/YuAn0630/makerspace-bugbot/blob/main/1_gogpwn50r5cunc_dlxnu9a%20(1).jpg)
 
 * Game controller
- 
+ ![Game controller](https://github.com/YuAn0630/makerspace-bugbot/blob/main/Webp.net-resizeimage%20(7).jpg)
 
 
 * 
